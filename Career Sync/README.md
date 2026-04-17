@@ -1,4 +1,4 @@
-# EduPath – AI-Powered Career Growth Platform
+# Career Sync – AI-Powered Career Growth Platform
 
 A full-stack MERN application connecting students with mentors through a hiring pipeline system, real-time chat, and AI career guidance.
 
